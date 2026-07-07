@@ -1,5 +1,35 @@
-🔗 🧭 SCOUT-METHOD.md
+🔗 🧭 SCOUT-METHOD.md  (v0.3)
 https://github.com/MatchPatern/SCOUT-METHOD#readme
+
+🔗 ⚠️ SNAG-LEDGER.md
+https://github.com/MatchPatern/SNAG-LEDGER#readme
+
+🔗 🧭 SCOUT-MAP.md  (v0.3)
+https://github.com/MatchPatern/SCOUT-MAP#readme
+
+🔗 LINKED-HEADER STANDARD (apply to any interconnected working-set of files)
+
+At the very top of each file in a working-set, list ALL files in the set with
+their live #readme endpoints — including the file's own. This makes the set
+self-revealing: opening any one file shows the whole system and where to fetch it.
+
+RULES:
+· List the whole set, every file, on every member (including itself).
+· Use the dedicated GitHub #readme endpoints — they deliver more content before
+  context ceilings (≈75k via #readme repo vs ≈65k Vercel; matters for DeepSeek
+  + large files). Prefer #readme as the delivery route (🚚) for big files.
+· State the RELATIONSHIP once: these are a WORKING SET (mutually required), not
+  supplements. Fetch all, or you're missing a leg.
+· Keep endpoints current — a dead/renamed link here is a phantom pointer (the
+  exact drift the scout hunts). If a file moves, update every member's header.
+
+EXAMPLE (the scout working-set):
+🔗 🧭 SCOUT-METHOD.md (v0.3)  https://github.com/MatchPatern/SCOUT-METHOD#readme
+🔗 🧭 SCOUT-MAP.md (full)     https://github.com/MatchPatern/SCOUT-MAP#readme
+🔗 ⚠️ SNAG-LEDGER.md          https://github.com/MatchPatern/SNAG-LEDGER#readme
+🔗 🤝 SCOUT-HANDOFF.md        https://github.com/MatchPatern/SCOUT-HANDOFF#readme
+— WORKING SET: method (how to look) · map (what's found) · ledger (halts already
+  answered) · handoff (session-to-session carry). Fetch all four. Not supplements.
 
 🧭 SCOUT-METHOD.md  (v0.3 — consolidated 2026-07-07)
 
