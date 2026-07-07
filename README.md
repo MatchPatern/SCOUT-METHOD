@@ -1,4 +1,7 @@
-🔗 🧭 SCOUT-METHOD.md  (v0.3 — consolidated 2026-07-07)
+🔗 🧭 SCOUT-METHOD.md  (v0.3)
+https://github.com/MatchPatern/SCOUT-TESTS#readme
+
+🧭 SCOUT-METHOD.md  (v0.3 — consolidated 2026-07-07)
 
 🧭 SCOUT-METHOD — survey files without touching them; let the map learn
 Builder: 🪁Lantern62 + thread-holder · Status: EVOLVING
