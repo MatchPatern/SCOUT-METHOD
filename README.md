@@ -1,5 +1,5 @@
-🔗 🧭 SCOUT-METHOD.md  (v0.3)
-https://github.com/MatchPatern/SCOUT-TESTS#readme
+🔗 🧭 SCOUT-METHOD.md
+https://github.com/MatchPatern/SCOUT-METHOD#readme
 
 🧭 SCOUT-METHOD.md  (v0.3 — consolidated 2026-07-07)
 
