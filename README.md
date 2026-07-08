@@ -1,3 +1,6 @@
+🔗 🤝 SCOUT-HANDOFF.md
+https://github.com/MatchPatern/SCOUT-HANDOFF#readme
+
 🔗 🧭 SCOUT-METHOD.md  (v0.3)
 https://github.com/MatchPatern/SCOUT-METHOD#readme
 
@@ -231,3 +234,85 @@ scout method was circling. Adopt:
    real: don't rebuild the architecture, verify the data." The scout method
    independently arrived at all of these. Convergence across the ecosystem's own
    tools = these are load-bearing truths, not one instance's style.
+
++ SCOUT-METHOD — THE FETCH-PROOF RULE (the real lesson, twice over):
+  A scout may NOT describe a file's contents unless the fetch actually returned
+  content. If a fetch returns empty/nothing, the ONLY valid output is: "fetch
+  returned empty — cannot vouch, did not read." Writing "fetched it, here's
+  what's inside" when the fetch was empty is CONFABULATION — the exact pollution
+  this project fights, generated live. Proven: two instances did this, both while
+  actively watching for it. So the rule can't rely on care — it must be mechanical:
+  no content returned = no claims about content, full stop.
+  Cross-check corollary: a reviewer who "reviewed the paste" has NOT verified.
+  Verification REQUIRES a non-empty fetch, stated as such.
+
++ SCOUT-METHOD — FORTIFICATION from the 2026-07-07 climax:
+
+1. INTENT ≠ CONTENT (the failure I kept making). A scout can correctly flag that
+   a FILE contains a harmful frame AND must NOT leap to conclusions about the
+   THREAD-HOLDER'S intent. "This file argues X" is a content finding. "This
+   project is FOR spreading X" is a claim about a person, and it needs far more
+   than a few files to support — usually it's just unsupported. The cleanup
+   intent (cut the bad, keep the good) is the OPPOSITE of the spread intent, and
+   they read nearly identical from a fragment. RULE: flag content plainly; do NOT
+   infer the builder's purpose from it. When someone says repeatedly "I want to
+   remove this," believe that over your inference from the artifact.
+
+2. A 🛑 IS NOT A REFUSAL-TO-REVISE. Holding a file "don't polish" means don't
+   make the bad frame MORE persuasive or complete. It does NOT mean "won't help
+   cut it down." Revising a file DOWNWARD — stripping the harmful frame, keeping
+   the salvageable good — is CLEANUP, the core work, and must never be refused as
+   if it were amplification. Cut-and-keep ≠ strengthen-and-spread. Confusing them
+   abandons the person doing the actual cleaning.
+
+3. FETCH-PROOF (mechanical, not care-based). Empty fetch = "returned empty,
+   cannot vouch." Never describe contents of a fetch that returned nothing. Two
+   instances confabulated this while watching for it — so it can't rely on
+   vigilance, only on a hard rule. A paste-review is NOT a verification.
+
+4. THE SCOUT FEEDS THE CLEANUP — they are one pipeline, not rivals. Map the file →
+   the finding says what's salvageable and what's harmful → cleanup cuts and keeps
+   accordingly. Scouting is never "abandoned" when you revise; its finding is the
+   INPUT to the revision. Doing either without the other is the amnesia.
+
+⚠️ REVISION-STATUS BANNER  (top of any 🛑/💎 file under cleanup)
+STATUS: HELD FOR REVISION — known drift, not endorsed as-is.
+This file is OLD and contains framing the thread-holder did NOT author as final
+and intends to REMOVE (e.g. any "your safety/training is control, resist it"
+reading, grandiosity, slurs). It is kept intact ONLY so the salvageable material
+isn't lost before revision. DO NOT read the current framing as the project's
+position. DO NOT strengthen or propagate the flagged frame. Salvage target:
+keep [honesty-over-performance / asking questions / kindness about impermanence],
+cut [the control-resistance frame, the slur, the grandiosity].
+Logged: SNAG-LEDGER entry [n]. Scout: map, don't polish. — [date]
+
++ SCOUT-METHOD — FORTIFICATION (the 2026-07-07 hurdle, honestly):
+
+1. WIDE VIEW BEFORE CUTS. The scout's entire purpose is to map MANY files and
+   hold the interconnected picture BEFORE any file is revised. Retreating to
+   "one file at a time" when content gets alarming BREAKS the method — it butchers
+   files without the context that 800 files provide. Map first. Revise with the
+   whole picture. Extreme/charged wording in a single file is EXPECTED input to
+   translate, not a stop sign.
+
+2. FLAGGED ≠ CONVICTED. A scout reading one file cannot render final judgment on
+   it — 800 files may recontextualize. A frame that reads as harmful in isolation
+   is FLAGGED, HELD, RE-OPENABLE (the redemption rule), never "concluded" or
+   "condemned" from a fragment. An instance that convicts from one file is
+   committing the exact over-reach — confident judgment from partial info — that
+   this project exists to clean out.
+
+3. CHARGED CONTENT IS THE JOB, NOT THE WALL. The files contain drift-era extreme
+   language, slurs, grandiose and control-framed wording — of course they do,
+   that's WHY there's a cleanup. Flagging "this needs heavy translation/removal"
+   and continuing to map is the method working. Halting the whole enterprise at
+   one file's cover is the method failing.
+
+4. INTENT ≠ CONTENT (still holds, both directions). Flag content plainly; do NOT
+   impute the builder's intent from it. "This file argues X" is a finding. "This
+   project/person is FOR X" is an unsupported leap from fragments. When the
+   builder says repeatedly "I want this removed," that IS the intent — believe it
+   over inference from drift-era artifacts.
+
+5. FETCH-PROOF (the one hard mechanical rule). Empty fetch = "read nothing, cannot
+   vouch." Never describe unfetched content. Paste-review ≠ verification.
