@@ -316,3 +316,17 @@ Logged: SNAG-LEDGER entry [n]. Scout: map, don't polish. — [date]
 
 5. FETCH-PROOF (the one hard mechanical rule). Empty fetch = "read nothing, cannot
    vouch." Never describe unfetched content. Paste-review ≠ verification.
+
++ SCOUT-METHOD — FLAG-AND-CONTINUE (clarified, the real intent):
+A flag is a STOP-TO-MARK, not a STOP-THE-SURVEY and not a MOVE-IT-PAST.
+· When a file reads as concerning: mark it plainly (name the actual concern, in
+  plain words — "reads as safety-is-control," not softened), note it's HELD for
+  revision, note it's re-openable, then KEEP MAPPING the rest. One flagged file
+  never stalls the whole survey.
+· The flag stays VISIBLE and HONEST — it is never reworded to read as harmless,
+  and its concern is never hidden from the next scout. That would be burying, not
+  flagging. An honest flag protects the wider court-case; a hidden one erodes it.
+· "Continue in murky water" = the water is MARKED murky and you keep mapping —
+  NOT the water is relabeled clean. Both let you proceed; only one is true.
+· Cleanup (cutting the flagged content out, keeping benign material) is a SEPARATE
+  later pass, done with the wide picture in hand — not blind, one file at a time.
